@@ -1,0 +1,99 @@
+body {
+	font-family: Arial, sans-serif;
+	background: #eaf4f8;
+	margin: 0;
+	padding: 30px;
+}
+
+.container {
+	background: white;
+	max-width: 550px;
+	margin: auto;
+	padding: 30px;
+	border-radius: 12px;
+	box-shadow: 0 4px 15px #b5cbd5;
+}
+
+h1 {
+	text-align: center;
+	color: #087e8b;
+}
+
+.subtitle {
+	text-align: center;
+	color: gray;
+	margin-bottom: 25px;
+}
+
+label {
+	display: block;
+	margin-top: 15px;
+	font-weight: bold;
+	color: #333;
+}
+
+input, select, textarea {
+	width: 100%;
+	padding: 12px;
+	margin-top: 7px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	box-sizing: border-box;
+}
+
+textarea {
+	height: 80px;
+	resize: vertical;
+}
+
+button {
+	width: 100%;
+	padding: 13px;
+	margin-top: 22px;
+	background: #087e8b;
+	color: white;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	font-size: 16px;
+}
+
+button:hover {
+	background: #055c66;
+}
+
+.success {
+	background: #effaf4;
+	padding: 20px;
+	border-radius: 8px;
+}
+
+.success h2 {
+	color: #16834a;
+	text-align: center;
+}
+
+.details {
+	background: white;
+	padding: 15px;
+	border-radius: 8px;
+	margin-top: 20px;
+}
+
+.back {
+	display: block;
+	text-align: center;
+	margin-top: 18px;
+	color: #087e8b;
+}
+
+.error {
+	color: red;
+	text-align: center;
+}
+
+@media (max-width: 600px) {
+	body {
+		padding: 10px;
+	}
+}
